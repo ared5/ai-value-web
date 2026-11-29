@@ -31,6 +31,8 @@ h2 { font-size: 28px; margin: 0 0 12px; letter-spacing: -.01em; }
 .beta { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 16px; padding: 36px; margin-bottom: 56px; }
 .beta p { color: var(--suave); margin: 0 0 18px; }
 .aviso { font-size: 14px; color: var(--suave); border-top: 1px solid var(--linea); padding: 24px 0 40px; }
+.yt { font-size: 14px; color: var(--suave); margin: -24px 0 0; padding-bottom: 40px; }
+.yt a:first-child { display: inline-flex; align-items: center; gap: 8px; color: var(--tinta); text-decoration: none; font-weight: 600; }
 .legal { max-width: 760px; padding: 48px 0; }
 .legal h1 { font-size: 36px; }
 .legal h2 { font-size: 21px; margin-top: 32px; }
