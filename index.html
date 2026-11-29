@@ -4,60 +4,170 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI-VALUE · Sigue tus empresas con números claros</title>
-<meta name="description" content="AI-VALUE valora cualquier empresa cotizada con gráficos: calidad del negocio, supuestos y tres escenarios a 5 años. Para revisar tus empresas cada trimestre.">
+<meta name="description" content="AI-VALUE valora cualquier empresa cotizada con gráficos: calidad del negocio, tres escenarios a 5 años, competidores, analistas de IA y tu cartera con alertas. Para revisar tus empresas cada trimestre.">
+<meta property="og:title" content="AI-VALUE · Sigue tus empresas con números claros">
+<meta property="og:description" content="Calidad, escenarios, competidores y alertas de tus empresas, todo en gráficos. Beta gratis.">
+<meta property="og:image" content="https://ared5.github.io/ai-value-web/ficha.jpg">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=4">
 </head>
 <body>
 <header><div class="envoltorio">
-  <a class="marca" href="./">AI-VALUE</a>
-  <nav><a class="solo-escritorio" href="#como">Cómo funciona</a><a href="#precios">Precios</a><a href="privacidad.html">Privacidad</a><a class="solo-escritorio" href="terminos.html">Condiciones</a></nav>
+  <a class="marca" href="./" aria-label="AI-VALUE, inicio">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="13" width="5.5" height="9" rx="1.6" fill="#EF4444"/><rect x="10.25" y="8" width="5.5" height="14" rx="1.6" fill="#5B8DEF"/><rect x="17.5" y="3" width="5.5" height="19" rx="1.6" fill="#10B981"/><rect x="1" y="12.2" width="24" height="1.4" rx=".7" fill="#9CA3AF"/></svg>
+    AI-VALUE</a>
+  <nav><a class="solo-escritorio" href="#que-ves">Qué ves</a><a class="solo-escritorio" href="#rutina">Cómo se usa</a><a href="#precios">Precios</a><a class="solo-escritorio" href="#preguntas">Preguntas</a></nav>
 </div></header>
 
-<main class="envoltorio">
-  <section class="portada">
+<main>
+  <section class="portada envoltorio">
     <div>
-      <h1>Revisa tus empresas cada trimestre, con números claros</h1>
-      <p class="entradilla">Escribe un ticker de cualquier mercado y AI-VALUE te enseña cuánto vale la empresa, qué tiene que pasar
-        para que lo valga y si los supuestos se siguen cumpliendo. Todo en gráficos, sin hojas de cálculo.</p>
-      <a class="boton" href="#precios">Apúntate a la beta gratis</a>
-      <a class="boton secundario" href="#como">Cómo funciona</a>
+      <p class="etiqueta">Beta abierta · gratis</p>
+      <h1>Una buena empresa no siempre es una buena inversión</h1>
+      <p class="entradilla">AI-VALUE te dice las dos cosas. Escribe un ticker de cualquier mercado y en un minuto ves
+        si el negocio es bueno, cuánto puede valer en tres escenarios y qué tiene que pasar para que lo valga.
+        Todo en gráficos, sin hojas de cálculo.</p>
+      <div class="acciones">
+        <a class="boton" href="#precios">Apúntate a la beta gratis</a>
+        <a class="boton secundario" href="#que-ves">Ver qué analiza</a>
+      </div>
+      <ul class="cifras">
+        <li><b>Cualquier mercado</b><span>EE. UU., Europa y resto del mundo</span></li>
+        <li><b>Hasta 10-15 años</b><span>de cuentas oficiales (SEC y ESEF)</span></li>
+        <li><b>3 escenarios</b><span>bajista, base y alcista a 5 años</span></li>
+      </ul>
     </div>
-    <figure style="margin:0">
-      <img class="ficha" src="ficha.jpg" alt="Ficha de AI-VALUE con el precio, el valor esperado a 5 años, tres escenarios y la nota de calidad de una empresa" width="720" height="900">
-      <figcaption class="pie-ficha">Ficha generada por AI-VALUE con datos públicos.</figcaption>
+    <figure class="marco-ficha">
+      <img class="ficha" src="ficha.jpg" alt="Ficha de AI-VALUE de Inditex: precio, valor esperado a 5 años, tres escenarios y nota de calidad" width="720" height="900">
+      <figcaption class="pie-ficha">Ficha real de Inditex generada por AI-VALUE con datos públicos.</figcaption>
     </figure>
   </section>
 
-  <section id="como">
-    <h2>Cómo funciona</h2>
-    <div class="pasos">
-      <div class="paso"><div class="num">1 · CALIDAD</div><h3>¿Es un buen negocio?</h3>
-        <p>Rentabilidad, conversión en caja, dilución y deuda, con una nota de 0 a 100 y un semáforo por pilar.</p></div>
-      <div class="paso"><div class="num">2 · SUPUESTOS</div><h3>¿Qué tiene que pasar?</h3>
-        <p>Crecimiento, márgenes y múltiplo de salida, propuestos por analistas de IA y ajustables por ti.</p></div>
-      <div class="paso"><div class="num">3 · ESCENARIOS</div><h3>¿Cuánto puede valer?</h3>
-        <p>Bajista, base y alcista a 5 años, con su probabilidad y el precio por debajo del que tendría sentido comprar.</p></div>
+  <section class="franja">
+    <div class="envoltorio dos-columnas">
+      <div>
+        <h2>Cuatro preguntas antes de comprar</h2>
+        <p class="suave">La mayoría de los errores al invertir no vienen de elegir mal la empresa, sino de pagar demasiado
+          por ella o de no darse cuenta de que algo ha cambiado. AI-VALUE ordena el análisis en cuatro preguntas sencillas.</p>
+      </div>
+      <ol class="preguntas-clave">
+        <li><span class="punto verde"></span><div><b>¿Es un buen negocio?</b> Rentabilidad, caja, dilución y deuda.</div></li>
+        <li><span class="punto azul"></span><div><b>¿Qué tiene que pasar?</b> Crecimiento, márgenes y múltiplo, explicados.</div></li>
+        <li><span class="punto morado"></span><div><b>¿Cuánto puede valer?</b> Tres futuros posibles con su probabilidad.</div></li>
+        <li><span class="punto naranja"></span><div><b>¿Sigue en pie la tesis?</b> Cada trimestre, con alertas.</div></li>
+      </ol>
     </div>
   </section>
 
-  <section id="precios">
-    <h2>Precios</h2>
-    <p class="entradilla-precios">Cada semana publicamos el análisis de una empresa hecho con la propia herramienta. Elige cómo quieres probarla.</p>
+  <section id="que-ves" class="envoltorio">
+    <h2 class="centrado">Lo que ves al analizar una empresa</h2>
+    <p class="suave centrado estrecho">Capturas de la propia aplicación. Nada de tablas interminables: cada idea tiene su gráfico y una frase que lo explica.</p>
+
+    <div class="bloque">
+      <div class="texto">
+        <div class="num">1 · CALIDAD</div>
+        <h3>Una nota de 0 a 100 para saber si el negocio merece la pena</h3>
+        <p>¿Gana más de lo que le cuesta su capital? ¿El beneficio se convierte en caja de verdad? ¿Te diluyen con nuevas acciones?
+          ¿La deuda es un riesgo? Cuatro pilares con semáforo y diez años de historia para evitar las trampas de valor.</p>
+      </div>
+      <img class="captura" src="img/calidad.webp" alt="Nota de calidad con medidor de 0 a 100 y gráficos de rentabilidad, conversión en caja y dilución" loading="lazy" width="1200" height="498">
+    </div>
+
+    <div class="bloque">
+      <div class="texto">
+        <div class="num">2 · ESCENARIOS</div>
+        <h3>Tres futuros posibles, no un único precio objetivo</h3>
+        <p>Bajista, base y alcista a cinco años, cada uno con su probabilidad. Verás el valor esperado, la rentabilidad anual
+          que puedes esperar, la probabilidad de perder dinero y el precio por debajo del cual tendría sentido comprar.
+          Mueve los deslizadores y todo se recalcula al instante.</p>
+      </div>
+      <img class="captura" src="img/escenarios.webp" alt="Tarjetas de escenarios bajista, base y alcista con deslizadores de probabilidad, crecimiento, margen y múltiplos" loading="lazy" width="1200" height="459">
+    </div>
+
+    <div class="bloque lado">
+      <div class="texto">
+        <div class="num">3 · ANALISTAS DE IA</div>
+        <h3>Analistas de IA que proponen los supuestos y los critican</h3>
+        <p>Un equipo de agentes estudia el crecimiento, la rentabilidad y la valoración, y un comité escéptico busca los fallos.
+          Cada supuesto llega con su justificación en una línea, y tú decides si lo aceptas o lo cambias.</p>
+      </div>
+      <img class="captura estrecha" src="img/analistas.webp" alt="Panel de supuestos con deslizadores y la justificación de los analistas de IA debajo de cada uno" loading="lazy" width="360" height="697">
+    </div>
+
+    <div class="bloque">
+      <div class="texto">
+        <div class="num">4 · COMPETIDORES</div>
+        <h3>¿Más barata o peor que sus rivales?</h3>
+        <p>La comparamos con sus competidores directos usando las mismas cifras para todos: múltiplos, crecimiento, márgenes,
+          rentabilidad y deuda. Un vistazo te dice si pagas más por crecer más o por un negocio mejor.</p>
+      </div>
+      <img class="captura" src="img/competidores.webp" alt="Comparativa con competidores: PER, EV/EBITDA, rentabilidad por flujo de caja y crecimiento de ventas" loading="lazy" width="1200" height="381">
+    </div>
+
+    <div class="bloque">
+      <div class="texto">
+        <div class="num">5 · ACTUALIDAD</div>
+        <h3>Lo último de la empresa, traducido a tus supuestos</h3>
+        <p>Últimos trimestres, resultados frente a lo esperado, precios objetivo de los analistas de bolsa y noticias recientes.
+          Y lo más importante: qué implica todo eso para tu valoración.</p>
+      </div>
+      <img class="captura" src="img/actualidad.webp" alt="Últimos trimestres de ventas y margen, beneficio por acción real frente a esperado y precio objetivo de los analistas" loading="lazy" width="1200" height="539">
+    </div>
+
+    <div class="bloque">
+      <div class="texto">
+        <div class="num">6 · CARTERA Y ALERTAS</div>
+        <h3>Tus empresas en un mapa, y un aviso cuando entran en precio</h3>
+        <p>Sigue las empresas que te interesan. El mapa cruza calidad y rentabilidad esperada, y AI-VALUE te avisa cuando una
+          se acerca a tu precio de compra o cuando conviene volver a revisarla.</p>
+      </div>
+      <img class="captura" src="img/cartera.webp" alt="Mi cartera: empresas en seguimiento, en zona de compra y mapa de oportunidades de calidad frente a rentabilidad esperada" loading="lazy" width="1200" height="476">
+    </div>
+  </section>
+
+  <section id="rutina" class="franja">
+    <div class="envoltorio dos-columnas">
+      <div>
+        <h2>Pensada para usarla cada trimestre</h2>
+        <p class="suave">No es una herramienta para mirar una vez. Es tu rutina de seguimiento: cuando una empresa presenta
+          resultados, la vuelves a analizar en un minuto y compruebas si todo sigue yendo bien.</p>
+        <ol class="ciclo">
+          <li><b>Analiza</b> una empresa escribiendo su ticker.</li>
+          <li><b>Guárdala</b> en tu cartera con tu precio de compra.</li>
+          <li><b>Abre la app</b> y te avisa si alguna entra en zona de compra.</li>
+          <li><b>Revisa</b> si los supuestos se cumplen y ajusta en un clic.</li>
+        </ol>
+        <a class="boton" href="#precios">Quiero probarla</a>
+      </div>
+      <figure class="movil">
+        <video src="img/short_itx.mp4" poster="img/short_itx.jpg" muted loop playsinline autoplay preload="metadata" controls
+          aria-label="Vídeo corto: análisis de Inditex hecho con AI-VALUE"></video>
+        <figcaption class="pie-ficha">Cada semana analizamos una empresa en vídeo con la propia herramienta.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="precios" class="envoltorio">
+    <h2 class="centrado">Precios</h2>
+    <p class="entradilla-precios centrado estrecho">Todavía no cobramos nada. Elige la opción que te interesa y te avisamos cuando abra.</p>
     <div class="planes">
       <div class="plan">
         <div class="num">BETA</div><h3>Gratis</h3>
         <p>Acceso a la beta mientras dure. Análisis de cualquier empresa cotizada.</p>
+        <ul class="incluye"><li>Calidad y escenarios</li><li>Cualquier mercado</li><li>Ayúdanos a mejorarla</li></ul>
         <button class="boton" data-plan="beta">Apúntate a la beta gratis</button>
       </div>
       <div class="plan destacado">
-        <div class="num">FUNDADOR · PLAZAS LIMITADAS</div><h3>5 € <small>/mes, para siempre</small></h3>
-        <p>Para los primeros usuarios: todo lo de pago a precio fijo de por vida.</p>
+        <div class="cinta">Plazas limitadas</div>
+        <div class="num">FUNDADOR</div><h3>5 € <small>/mes, para siempre</small></h3>
+        <p>Para los primeros usuarios: todo lo del plan de pago a precio fijo de por vida.</p>
+        <ul class="incluye"><li>Todo lo de Pro</li><li>Precio congelado de por vida</li><li>Voz directa en la hoja de ruta</li></ul>
         <button class="boton" data-plan="fundador">Quiero el precio fundador</button>
       </div>
       <div class="plan">
         <div class="num">PRO</div><h3>8-10 € <small>/mes</small></h3>
-        <p>O unos 80 € al año. Cartera, alertas trimestrales y analistas de IA.</p>
+        <p>O unos 80 € al año.</p>
+        <ul class="incluye"><li>Cartera y alertas trimestrales</li><li>Analistas de IA</li><li>Competidores y actualidad</li></ul>
         <button class="boton secundario" data-plan="pago">Me interesa el plan de pago</button>
       </div>
     </div>
@@ -75,12 +185,32 @@
     </div>
   </section>
 
-  <p class="aviso">AI-VALUE es una herramienta educativa. Nada de lo que muestra es asesoramiento ni una recomendación de inversión.
-    Los análisis se generan automáticamente a partir de datos públicos y pueden contener errores. · <a href="privacidad.html">Política de privacidad</a> · <a href="terminos.html">Condiciones del servicio</a></p>
-  <p class="yt"><a href="https://www.youtube.com/t/terms"><svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><rect width="34" height="24" rx="6" fill="#FF0000"/><path d="M13.5 6.8v10.4L22.5 12z" fill="#fff"/></svg>
-    <span>Desarrollado con YouTube API Services</span></a> · Al usar AI-VALUE aceptas los
-    <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a> y la
-    <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+  <section id="preguntas" class="envoltorio estrecho">
+    <h2 class="centrado">Preguntas frecuentes</h2>
+    <details><summary>¿Me dice qué acciones comprar?</summary>
+      <p>No. AI-VALUE es una herramienta educativa: te enseña cuánto puede valer una empresa según unos supuestos que tú controlas,
+        en tres escenarios. La decisión siempre es tuya.</p></details>
+    <details><summary>¿De dónde salen los datos?</summary>
+      <p>De fuentes públicas: las cuentas oficiales que las empresas presentan a los reguladores (SEC en EE. UU. y ESEF en Europa)
+        y cotizaciones de mercado. Así tienes hasta 10-15 años de historia cuando está disponible.</p></details>
+    <details><summary>¿Qué empresas puedo analizar?</summary>
+      <p>Cualquier empresa cotizada de cualquier mercado. La aplicación detecta sola si es una empresa industrial o de servicios,
+        un banco o aseguradora, o una inmobiliaria, y usa el método de valoración que le corresponde.</p></details>
+    <details><summary>¿Necesito saber de finanzas?</summary>
+      <p>Ayuda, pero no hace falta ser experto. Cada gráfico lleva una frase que explica qué mirar, y los analistas de IA
+        justifican cada supuesto en lenguaje sencillo.</p></details>
+    <details><summary>¿En qué ordenador funciona?</summary>
+      <p>La beta es una aplicación para Windows. Te avisaremos cuando haya otras versiones.</p></details>
+  </section>
+
+  <div class="envoltorio">
+    <p class="aviso">AI-VALUE es una herramienta educativa. Nada de lo que muestra es asesoramiento ni una recomendación de inversión.
+      Los análisis se generan automáticamente a partir de datos públicos y pueden contener errores. · <a href="privacidad.html">Política de privacidad</a> · <a href="terminos.html">Condiciones del servicio</a></p>
+    <p class="yt"><a href="https://www.youtube.com/t/terms"><svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><rect width="34" height="24" rx="6" fill="#FF0000"/><path d="M13.5 6.8v10.4L22.5 12z" fill="#fff"/></svg>
+      <span>Desarrollado con YouTube API Services</span></a> · Al usar AI-VALUE aceptas los
+      <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a> y la
+      <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+  </div>
 </main>
 <script src="config.js?v=3"></script>
 <script src="interes.js?v=2"></script>
