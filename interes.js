@@ -21,7 +21,7 @@
       } else if (cfg.goatcounter && n++ < 20) { setTimeout(intento, 250); }
     })();
   }
-  var nombres = { beta: "la beta gratis", fundador: "el precio fundador", pago: "el plan de pago" };
+  var nombres = { beta: "la beta gratis", completo: "el plan Completo", pago: "el plan Completo + IA", fundador: "el precio fundador" };
   document.querySelectorAll("[data-plan]").forEach(function (b) {
     b.addEventListener("click", function () {
       var plan = b.getAttribute("data-plan");

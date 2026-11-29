@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://aivalue.es/">
 <meta property="og:image" content="https://aivalue.es/ficha.jpg">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="estilo.css?v=7">
+<link rel="stylesheet" href="estilo.css?v=8">
 </head>
 <body>
 <header><div class="envoltorio">
@@ -151,26 +151,32 @@
 
   <section id="precios" class="envoltorio">
     <h2 class="centrado">Precios</h2>
-    <p class="entradilla-precios centrado estrecho">Todavía no cobramos nada. Elige la opción que te interesa y te avisamos cuando abra.</p>
-    <div class="planes">
+    <p class="entradilla-precios centrado estrecho">Durante la beta no cobramos nada. Elige el plan que te interesa y te avisamos cuando abra.</p>
+    <div class="planes cuatro">
       <div class="plan">
         <div class="num">BETA</div><h3>Gratis</h3>
-        <p>Acceso a la beta mientras dure. Análisis de cualquier empresa cotizada.</p>
-        <ul class="incluye"><li>Calidad y escenarios</li><li>Cualquier mercado</li><li>Ayúdanos a mejorarla</li></ul>
+        <p>Para probarla y seguir tus primeras empresas.</p>
+        <ul class="incluye"><li>10 análisis al mes</li><li>Cartera de 5 empresas</li><li>Calidad, escenarios y competidores</li><li class="no">Sin analistas de IA</li></ul>
         <button class="boton" data-plan="beta">Apúntate a la beta gratis</button>
       </div>
-      <div class="plan destacado">
-        <div class="cinta">Plazas limitadas</div>
-        <div class="num">FUNDADOR</div><h3>5 € <small>/mes, para siempre</small></h3>
-        <p>Para los primeros usuarios: todo lo del plan de pago a precio fijo de por vida.</p>
-        <ul class="incluye"><li>Todo lo de Pro</li><li>Precio congelado de por vida</li><li>Voz directa en la hoja de ruta</li></ul>
-        <button class="boton" data-plan="fundador">Quiero el precio fundador</button>
+      <div class="plan">
+        <div class="num">COMPLETO</div><h3>5 € <small>/mes</small></h3>
+        <p>Para revisar todas tus empresas cada trimestre.</p>
+        <ul class="incluye"><li>Análisis ilimitados</li><li>Cartera sin límite y alertas</li><li>Todo lo de la beta</li><li class="no">Sin analistas de IA</li></ul>
+        <button class="boton secundario" data-plan="completo">Me interesa el Completo</button>
       </div>
       <div class="plan">
-        <div class="num">PRO</div><h3>8-10 € <small>/mes</small></h3>
-        <p>O unos 80 € al año.</p>
-        <ul class="incluye"><li>Cartera y alertas trimestrales</li><li>Analistas de IA</li><li>Competidores y actualidad</li></ul>
-        <button class="boton secundario" data-plan="pago">Me interesa el plan de pago</button>
+        <div class="num">COMPLETO + IA</div><h3>8 € <small>/mes</small></h3>
+        <p>Con los analistas de IA que proponen y critican los supuestos.</p>
+        <ul class="incluye"><li>Todo lo del Completo</li><li>Analistas de IA</li><li>Comité escéptico y actualidad</li></ul>
+        <button class="boton secundario" data-plan="pago">Me interesa con IA</button>
+      </div>
+      <div class="plan destacado">
+        <div class="cinta">Solo los primeros 100</div>
+        <div class="num">FUNDADOR</div><h3>6 € <small>/mes, de por vida</small></h3>
+        <p>El plan Completo + IA a precio congelado para siempre.</p>
+        <ul class="incluye"><li>Todo lo del Completo + IA</li><li>Precio fijo de por vida</li><li>Voz directa en la hoja de ruta</li></ul>
+        <button class="boton" data-plan="fundador">Quiero el precio fundador</button>
       </div>
     </div>
     <div id="gracias" class="gracias" hidden>
@@ -201,8 +207,9 @@
     <details><summary>¿Necesito saber de finanzas?</summary>
       <p>Ayuda, pero no hace falta ser experto. Cada gráfico lleva una frase que explica qué mirar, y los analistas de IA
         justifican cada supuesto en lenguaje sencillo.</p></details>
-    <details><summary>¿En qué ordenador funciona?</summary>
-      <p>La beta es una aplicación para Windows. Te avisaremos cuando haya otras versiones.</p></details>
+    <details><summary>¿Necesito instalar algo?</summary>
+      <p>No. AI-VALUE funciona en el navegador, desde el ordenador o el móvil. Ahora mismo está en beta cerrada con unos pocos
+        invitados: apúntate y te avisamos en cuanto abramos.</p></details>
   </section>
 
   <div class="envoltorio">
@@ -222,6 +229,6 @@ var o=new IntersectionObserver(function(es){es.forEach(function(e){v[e.target===
 o.observe(p);if(t)o.observe(t);})();
 </script>
 <script src="config.js?v=3"></script>
-<script src="interes.js?v=2"></script>
+<script src="interes.js?v=3"></script>
 </body>
 </html>
