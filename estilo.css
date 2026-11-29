@@ -205,4 +205,3 @@ picture { display: block; }
 .incluye li.no::before { border: 0; width: 10px; height: 2px; top: 13px; background: var(--suave); transform: none; }
 @media (max-width: 1000px) and (min-width: 601px) { .planes.cuatro { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .planes.cuatro { grid-template-columns: 1fr; gap: 24px; } }
-.pendiente { background: #FDE68A; color: #92400E; padding: 0 4px; border-radius: 4px; }
