@@ -77,7 +77,7 @@ h3 { line-height: 1.25; }
 .bloque p { color: var(--suave); margin: 0; }
 .captura { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--linea); background: #fff;
   box-shadow: 0 12px 36px rgba(16, 24, 40, .10); }
-.captura.estrecha { width: auto; max-height: 520px; justify-self: center; }
+.captura.estrecha { width: auto; max-height: 560px; justify-self: center; }
 
 /* Rutina */
 .ciclo { margin: 20px 0 28px; padding-left: 22px; display: grid; gap: 8px; }
