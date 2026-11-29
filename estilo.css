@@ -150,3 +150,51 @@ details p { color: var(--suave); margin: 10px 0 0; }
   nav a.solo-escritorio { display: none; }
   .franja { padding: 48px 0; }
 }
+
+/* Móvil */
+picture { display: block; }
+.barra-movil { display: none; }
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  header .envoltorio { height: 56px; }
+  .marca { font-size: 18px; }
+  .portada { padding: 28px 16px 40px; gap: 24px; }
+  .etiqueta { margin-bottom: 12px; }
+  h1 { font-size: 33px; line-height: 1.1; }
+  h2 { font-size: 25px; }
+  .entradilla { font-size: 17px; margin-bottom: 22px; }
+  .acciones { flex-direction: column; }
+  .acciones .boton { text-align: center; padding: 15px 22px; }
+  .cifras { grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 24px; padding-top: 16px; }
+  .cifras b { font-size: 14px; line-height: 1.25; margin-bottom: 2px; }
+  .cifras span { font-size: 12px; }
+  .ficha { border-radius: 12px; }
+  .franja { padding: 40px 0; }
+  .dos-columnas { gap: 24px; }
+  .preguntas-clave li { padding: 12px 14px; font-size: 15px; }
+  #que-ves { padding: 48px 16px 8px; }
+  #que-ves > .suave { margin-bottom: 20px; }
+  .bloque { padding: 28px 0; }
+  .bloque.lado { gap: 20px; }
+  .bloque .texto { margin-bottom: 16px; }
+  .bloque h3 { font-size: 21px; }
+  .bloque p { font-size: 15.5px; }
+  .captura { border-radius: 12px; box-shadow: 0 8px 24px rgba(16, 24, 40, .10); }
+  .captura.estrecha { max-height: 440px; }
+  .movil video { width: 240px; border-radius: 24px; border-width: 6px; }
+  .ciclo { margin: 16px 0 22px; }
+  #rutina .boton { display: block; text-align: center; }
+  #precios { padding: 48px 16px 8px; }
+  .planes { gap: 24px; }
+  .plan.destacado { order: -1; }
+  .plan { padding: 22px; }
+  .plan .boton { padding: 15px 22px; }
+  #preguntas { padding: 40px 16px 32px; }
+  summary { font-size: 15.5px; }
+  .aviso, .yt { font-size: 13px; }
+  .yt { padding-bottom: 96px; }
+  .barra-movil { display: block; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 20;
+    background: var(--acento); color: #fff; text-align: center; font-weight: 700; padding: 15px; border-radius: 12px;
+    text-decoration: none; box-shadow: 0 10px 30px rgba(16, 24, 40, .30); transition: transform .25s, opacity .25s; }
+  .barra-movil.oculta { transform: translateY(140%); opacity: 0; pointer-events: none; }
+}

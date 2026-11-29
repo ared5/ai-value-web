@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://aivalue.es/">
 <meta property="og:image" content="https://aivalue.es/ficha.jpg">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="estilo.css?v=6">
+<link rel="stylesheet" href="estilo.css?v=7">
 </head>
 <body>
 <header><div class="envoltorio">
@@ -71,7 +71,7 @@
         <p>¿Gana más de lo que le cuesta su capital? ¿El beneficio se convierte en caja de verdad? ¿Te diluyen con nuevas acciones?
           ¿La deuda es un riesgo? Cuatro pilares con semáforo y diez años de historia para evitar las trampas de valor.</p>
       </div>
-      <img class="captura" src="img/calidad.webp" alt="Calidad de Inditex: nota 94 de 100 y gráficos de rentabilidad, conversión en caja y dilución" loading="lazy" width="1400" height="556">
+      <picture><source media="(max-width: 600px)" srcset="img/m_calidad.webp"><img class="captura" src="img/calidad.webp" alt="Calidad de Inditex: nota 94 de 100 y gráficos de rentabilidad, conversión en caja y dilución" loading="lazy" width="1400" height="556"></picture>
     </div>
 
     <div class="bloque">
@@ -82,7 +82,7 @@
           que puedes esperar, la probabilidad de perder dinero y el precio por debajo del cual tendría sentido comprar.
           Mueve los deslizadores y todo se recalcula al instante.</p>
       </div>
-      <img class="captura" src="img/escenarios.webp" alt="Escenarios de Inditex: valor esperado, rentabilidad anual, gráfico por escenario y tarjetas bajista, base y alcista con deslizadores" loading="lazy" width="1400" height="947">
+      <picture><source media="(max-width: 600px)" srcset="img/m_escenarios.webp"><img class="captura" src="img/escenarios.webp" alt="Escenarios de Inditex: valor esperado, rentabilidad anual, gráfico por escenario y tarjetas bajista, base y alcista con deslizadores" loading="lazy" width="1400" height="947"></picture>
     </div>
 
     <div class="bloque lado">
@@ -93,7 +93,7 @@
           para que sepas si estás siendo optimista. Si quieres, un equipo de analistas de IA estudia la empresa, propone los
           supuestos con su justificación y un comité escéptico busca los fallos. Tú decides con un deslizador.</p>
       </div>
-      <img class="captura estrecha" src="img/supuestos.webp" alt="Supuestos de Inditex con deslizadores: consenso de analistas, medias y medianas históricas como referencia" loading="lazy" width="420" height="1121">
+      <picture><source media="(max-width: 600px)" srcset="img/m_supuestos.webp"><img class="captura estrecha" src="img/supuestos.webp" alt="Supuestos de Inditex con deslizadores: consenso de analistas, medias y medianas históricas como referencia" loading="lazy" width="420" height="1121"></picture>
     </div>
 
     <div class="bloque">
@@ -103,7 +103,7 @@
         <p>La comparamos con sus competidores directos usando las mismas cifras para todos: múltiplos, crecimiento, márgenes,
           rentabilidad y deuda. Un vistazo te dice si pagas más por crecer más o por un negocio mejor.</p>
       </div>
-      <img class="captura" src="img/competidores.webp" alt="Inditex frente a sus competidores: avisos de más cara o mejor, gráficos de burbujas y barras de PER, EV/EBITDA, flujo de caja y crecimiento" loading="lazy" width="1400" height="947">
+      <picture><source media="(max-width: 600px)" srcset="img/m_competidores.webp"><img class="captura" src="img/competidores.webp" alt="Inditex frente a sus competidores: avisos de más cara o mejor, gráficos de burbujas y barras de PER, EV/EBITDA, flujo de caja y crecimiento" loading="lazy" width="1400" height="947"></picture>
     </div>
 
     <div class="bloque">
@@ -113,7 +113,7 @@
         <p>Últimos trimestres, resultados frente a lo esperado, precios objetivo de los analistas de bolsa y noticias recientes.
           Y lo más importante: qué implica todo eso para tu valoración.</p>
       </div>
-      <img class="captura" src="img/actualidad.webp" alt="Actualidad de Inditex: últimos trimestres de ventas y margen, beneficio por acción real frente a esperado y precio objetivo de los analistas" loading="lazy" width="1400" height="641">
+      <picture><source media="(max-width: 600px)" srcset="img/m_actualidad.webp"><img class="captura" src="img/actualidad.webp" alt="Actualidad de Inditex: últimos trimestres de ventas y margen, beneficio por acción real frente a esperado y precio objetivo de los analistas" loading="lazy" width="1400" height="641"></picture>
     </div>
 
     <div class="bloque">
@@ -123,7 +123,7 @@
         <p>Sigue las empresas que te interesan. El mapa cruza calidad y rentabilidad esperada, y AI-VALUE te avisa cuando una
           se acerca a tu precio de compra o cuando conviene volver a revisarla.</p>
       </div>
-      <img class="captura" src="img/cartera.webp" alt="Mi cartera con Inditex: empresas en seguimiento, zona de compra y mapa de oportunidades de calidad frente a rentabilidad esperada" loading="lazy" width="1400" height="627">
+      <picture><source media="(max-width: 600px)" srcset="img/m_cartera.webp"><img class="captura" src="img/cartera.webp" alt="Mi cartera con Inditex: empresas en seguimiento, zona de compra y mapa de oportunidades de calidad frente a rentabilidad esperada" loading="lazy" width="1400" height="627"></picture>
     </div>
   </section>
 
@@ -214,6 +214,13 @@
       <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
   </div>
 </main>
+<a class="barra-movil" id="barra-movil" href="#precios">Apúntate a la beta gratis</a>
+<script>
+(function(){var b=document.getElementById("barra-movil"),p=document.getElementById("precios"),t=document.querySelector(".portada .acciones");
+if(!("IntersectionObserver" in window)||!b||!p)return;var v={};
+var o=new IntersectionObserver(function(es){es.forEach(function(e){v[e.target===p?"p":"t"]=e.isIntersecting});b.classList.toggle("oculta",!!(v.p||v.t))});
+o.observe(p);if(t)o.observe(t);})();
+</script>
 <script src="config.js?v=3"></script>
 <script src="interes.js?v=2"></script>
 </body>
