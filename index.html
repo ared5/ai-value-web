@@ -11,7 +11,7 @@
 <body>
 <header><div class="envoltorio">
   <a class="marca" href="./">AI-VALUE</a>
-  <nav><a class="solo-escritorio" href="#como">Cómo funciona</a><a href="#beta">Beta</a><a href="privacidad.html">Privacidad</a><a class="solo-escritorio" href="terminos.html">Condiciones</a></nav>
+  <nav><a class="solo-escritorio" href="#como">Cómo funciona</a><a href="#precios">Precios</a><a href="privacidad.html">Privacidad</a><a class="solo-escritorio" href="terminos.html">Condiciones</a></nav>
 </div></header>
 
 <main class="envoltorio">
@@ -20,7 +20,7 @@
       <h1>Revisa tus empresas cada trimestre, con números claros</h1>
       <p class="entradilla">Escribe un ticker de cualquier mercado y AI-VALUE te enseña cuánto vale la empresa, qué tiene que pasar
         para que lo valga y si los supuestos se siguen cumpliendo. Todo en gráficos, sin hojas de cálculo.</p>
-      <a class="boton" href="#beta">Apúntate a la beta gratuita</a>
+      <a class="boton" href="#precios">Apúntate a la beta gratis</a>
       <a class="boton secundario" href="#como">Cómo funciona</a>
     </div>
     <figure style="margin:0">
@@ -41,11 +41,38 @@
     </div>
   </section>
 
-  <section id="beta" class="beta">
-    <h2>Beta gratuita</h2>
-    <p>Estamos abriendo AI-VALUE a los primeros usuarios. Cada semana publicamos el análisis de una empresa en YouTube, TikTok y
-      en la newsletter, hecho con la propia herramienta.</p>
-    <a class="boton" href="#beta" id="enlace-beta">Muy pronto: newsletter y acceso a la beta</a>
+  <section id="precios">
+    <h2>Precios</h2>
+    <p class="entradilla-precios">Cada semana publicamos el análisis de una empresa hecho con la propia herramienta. Elige cómo quieres probarla.</p>
+    <div class="planes">
+      <div class="plan">
+        <div class="num">BETA</div><h3>Gratis</h3>
+        <p>Acceso a la beta mientras dure. Análisis de cualquier empresa cotizada.</p>
+        <button class="boton" data-plan="beta">Apúntate a la beta gratis</button>
+      </div>
+      <div class="plan destacado">
+        <div class="num">FUNDADOR · PLAZAS LIMITADAS</div><h3>5 € <small>/mes, para siempre</small></h3>
+        <p>Para los primeros usuarios: todo lo de pago a precio fijo de por vida.</p>
+        <button class="boton" data-plan="fundador">Quiero el precio fundador</button>
+      </div>
+      <div class="plan">
+        <div class="num">PRO</div><h3>8-10 € <small>/mes</small></h3>
+        <p>O unos 80 € al año. Cartera, alertas trimestrales y analistas de IA.</p>
+        <button class="boton secundario" data-plan="pago">Me interesa el plan de pago</button>
+      </div>
+    </div>
+    <div id="gracias" class="gracias" hidden>
+      <h3 id="gracias-titulo">¡Gracias!</h3>
+      <p>Todavía no cobramos nada: estamos midiendo el interés. Déjanos tu correo y te avisamos cuando abramos tu plan
+        (solo para eso; puedes darte de baja cuando quieras).</p>
+      <form id="form-aviso" method="post" target="_blank">
+        <input type="email" name="email" required placeholder="tu@correo.com" aria-label="Correo electrónico">
+        <input type="hidden" name="tag" id="form-tag">
+        <input type="hidden" name="metadata__origen" id="form-origen">
+        <button class="boton" type="submit">Avisadme</button>
+      </form>
+      <p class="pie-ficha" id="sin-form" hidden>El formulario se activa en unos días. Vuelve pronto.</p>
+    </div>
   </section>
 
   <p class="aviso">AI-VALUE es una herramienta educativa. Nada de lo que muestra es asesoramiento ni una recomendación de inversión.
@@ -55,5 +82,7 @@
     <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a> y la
     <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
 </main>
+<script src="config.js"></script>
+<script src="interes.js"></script>
 </body>
 </html>

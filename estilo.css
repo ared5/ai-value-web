@@ -46,3 +46,24 @@ h2 { font-size: 28px; margin: 0 0 12px; letter-spacing: -.01em; }
   nav a { margin-left: 14px; }
   nav a.solo-escritorio { display: none; }
 }
+.entradilla-precios { color: var(--suave); margin: 0 0 20px; }
+.planes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 24px; }
+.plan { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; }
+.plan.destacado { border: 2px solid var(--acento); }
+.plan .num { color: var(--acento); font-weight: 800; font-size: 13px; letter-spacing: .08em; }
+.plan h3 { font-size: 30px; margin: 6px 0; }
+.plan h3 small { font-size: 15px; color: var(--suave); font-weight: 500; }
+.plan p { color: var(--suave); font-size: 15px; flex: 1; }
+.plan .boton { border: 0; font: inherit; font-weight: 600; cursor: pointer; text-align: center; }
+.plan .boton.secundario { margin-left: 0; }
+.gracias { background: var(--tarjeta); border: 1px solid var(--acento); border-radius: 16px; padding: 28px; margin-bottom: 56px; }
+.gracias h3 { margin: 0 0 8px; }
+.gracias p { color: var(--suave); }
+#form-aviso { display: flex; gap: 10px; flex-wrap: wrap; }
+#form-aviso[hidden] { display: none; }
+#form-aviso input[type=email] { flex: 1; min-width: 220px; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--linea);
+  background: var(--fondo); color: var(--tinta); font: inherit; }
+#form-aviso .boton { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+#precios { padding-bottom: 8px; }
+@media (max-width: 760px) { .planes { grid-template-columns: 1fr; } }
+.plan .boton.secundario { border: 1px solid var(--linea); }
