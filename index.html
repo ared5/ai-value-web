@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://aivalue.es/">
 <meta property="og:image" content="https://aivalue.es/ficha.jpg">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="estilo.css?v=8">
+<link rel="stylesheet" href="estilo.css?v=9">
 </head>
 <body>
 <header><div class="envoltorio">
@@ -149,9 +149,13 @@
     </div>
   </section>
 
-  <section id="precios" class="envoltorio">
+  <section id="precios" class="envoltorio anual">
     <h2 class="centrado">Precios</h2>
     <p class="entradilla-precios centrado estrecho">Durante la beta no cobramos nada. Elige el plan que te interesa y te avisamos cuando abra.</p>
+    <div class="periodo" role="group" aria-label="Forma de pago">
+      <button type="button" data-periodo="mes" aria-pressed="false">Mensual</button>
+      <button type="button" data-periodo="anio" aria-pressed="true">Anual <span class="regalo">2 meses gratis</span></button>
+    </div>
     <div class="planes cuatro">
       <div class="plan">
         <div class="num">PRUEBA GRATIS</div><h3>0 €</h3>
@@ -160,25 +164,29 @@
         <button class="boton" data-plan="beta">Apúntate a la beta gratis</button>
       </div>
       <div class="plan">
-        <div class="num">COMPLETO</div><h3>5 € <small>/mes</small></h3>
+        <div class="num">COMPLETO</div><h3><span class="solo-mes">9 € <small>/mes</small></span><span class="solo-anio">90 € <small>/año</small></span></h3>
+        <div class="ahorro"><span class="solo-mes">o 90 € al año (2 meses gratis)</span><span class="solo-anio">Ahorras 18 € al año</span></div>
         <p>Para revisar todas tus empresas cada trimestre.</p>
         <ul class="incluye"><li>Análisis ilimitados</li><li>Cartera sin límite y alertas</li><li>Calidad, escenarios, competidores y actualidad</li><li class="no">Sin analistas de IA</li></ul>
         <button class="boton secundario" data-plan="completo">Me interesa el Completo</button>
       </div>
       <div class="plan">
-        <div class="num">COMPLETO + IA</div><h3>8 € <small>/mes</small></h3>
+        <div class="num">COMPLETO + IA</div><h3><span class="solo-mes">14 € <small>/mes</small></span><span class="solo-anio">140 € <small>/año</small></span></h3>
+        <div class="ahorro"><span class="solo-mes">o 140 € al año (2 meses gratis)</span><span class="solo-anio">Ahorras 28 € al año</span></div>
         <p>Con los analistas de IA que proponen y critican los supuestos.</p>
         <ul class="incluye"><li>Todo lo del Completo</li><li>Analistas de IA</li><li>Comité escéptico y actualidad</li></ul>
         <button class="boton secundario" data-plan="pago">Me interesa con IA</button>
       </div>
       <div class="plan destacado">
         <div class="cinta">Solo los primeros 100</div>
-        <div class="num">FUNDADOR</div><h3>6 € <small>/mes, de por vida</small></h3>
+        <div class="num">FUNDADOR</div><h3><span class="solo-mes">9 € <small>/mes, de por vida</small></span><span class="solo-anio">90 € <small>/año, de por vida</small></span></h3>
+        <div class="ahorro"><span class="solo-mes">o 90 € al año (2 meses gratis)</span><span class="solo-anio">Ahorras 18 € al año</span></div>
         <p>El plan Completo + IA a precio congelado para siempre.</p>
         <ul class="incluye"><li>Todo lo del Completo + IA</li><li>Precio fijo de por vida</li><li>Voz directa en la hoja de ruta</li></ul>
         <button class="boton" data-plan="fundador">Quiero el precio fundador</button>
       </div>
     </div>
+    <p class="pie-ficha centrado">Precios con IVA incluido. Sin permanencia: cancelas cuando quieras.</p>
     <div id="gracias" class="gracias" hidden>
       <h3 id="gracias-titulo">¡Gracias!</h3>
       <p>Todavía no cobramos nada: estamos midiendo el interés. Déjanos tu correo y te avisamos cuando abramos tu plan
@@ -227,6 +235,12 @@
 if(!("IntersectionObserver" in window)||!b||!p)return;var v={};
 var o=new IntersectionObserver(function(es){es.forEach(function(e){v[e.target===p?"p":"t"]=e.isIntersecting});b.classList.toggle("oculta",!!(v.p||v.t))});
 o.observe(p);if(t)o.observe(t);})();
+</script>
+<script>
+(function(){var s=document.getElementById("precios");if(!s)return;
+s.querySelectorAll("[data-periodo]").forEach(function(b){b.addEventListener("click",function(){
+var anual=b.getAttribute("data-periodo")==="anio";s.classList.toggle("anual",anual);
+s.querySelectorAll("[data-periodo]").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});});});})();
 </script>
 <script src="config.js?v=3"></script>
 <script src="interes.js?v=3"></script>
