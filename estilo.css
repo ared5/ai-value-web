@@ -205,3 +205,16 @@ picture { display: block; }
 .incluye li.no::before { border: 0; width: 10px; height: 2px; top: 13px; background: var(--suave); transform: none; }
 @media (max-width: 1000px) and (min-width: 601px) { .planes.cuatro { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .planes.cuatro { grid-template-columns: 1fr; gap: 24px; } }
+
+/* Selector mensual / anual de la sección de precios */
+.periodo { display: flex; width: max-content; max-width: 100%; margin: 0 auto 24px; padding: 4px; gap: 4px;
+  background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 999px; }
+.periodo button { border: 0; background: transparent; color: var(--tinta); font: inherit; font-weight: 600; font-size: 15px;
+  padding: 9px 18px; border-radius: 999px; cursor: pointer; }
+.periodo button[aria-pressed="true"] { background: var(--acento); color: #fff; }
+.periodo .regalo { font-size: 12px; font-weight: 700; margin-left: 4px; padding: 2px 8px; border-radius: 999px;
+  color: var(--verde); background: color-mix(in srgb, var(--verde) 14%, transparent); }
+.periodo button[aria-pressed="true"] .regalo { color: #fff; background: rgba(255,255,255,.2); }
+#precios.anual .solo-mes, #precios:not(.anual) .solo-anio { display: none; }
+.plan .ahorro { font-size: 13px; font-weight: 600; color: var(--verde); margin: -2px 0 10px; min-height: 18px; }
+#precios:not(.anual) .plan .ahorro { color: var(--suave); font-weight: 500; }
