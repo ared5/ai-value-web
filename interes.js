@@ -7,6 +7,13 @@
   try { if (origen) sessionStorage.setItem("aiv_ref", origen); else origen = sessionStorage.getItem("aiv_ref") || ""; } catch (e) {}
   origen = (origen || "directo").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 30) || "directo";
 
+  // El origen viaja a la app: cada enlace a app.aivalue.es lleva el mismo ?ref= (la app lo guarda al crear la cuenta).
+  if (origen !== "directo") {
+    document.querySelectorAll('a[href*="app.aivalue.es"]').forEach(function (a) {
+      try { var u = new URL(a.href); if (!u.searchParams.get("ref")) { u.searchParams.set("ref", origen); a.href = u.toString(); } } catch (e) {}
+    });
+  }
+
   if (cfg.goatcounter) {
     var s = document.createElement("script");
     s.async = true; s.src = "https://gc.zgo.at/count.js";
