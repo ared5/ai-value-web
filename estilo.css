@@ -218,3 +218,48 @@ picture { display: block; }
 #precios.anual .solo-mes, #precios:not(.anual) .solo-anio { display: none; }
 .plan .ahorro { font-size: 13px; font-weight: 600; color: var(--verde); margin: -2px 0 10px; min-height: 18px; }
 #precios:not(.anual) .plan .ahorro { color: var(--suave); font-weight: 500; }
+
+/* Plazas de fundador (contador real de la app; sin dato, textos generales) */
+.con-dato { display: none; }
+.plazas-ok .con-dato { display: inline; }
+.plazas-ok .sin-dato { display: none; }
+.aviso-plazas { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; padding: 8px 14px; border-radius: 999px;
+  font-size: 14.5px; color: var(--tinta); text-decoration: none; background: var(--tarjeta); border: 1px solid var(--linea); }
+.aviso-plazas:hover { border-color: var(--acento); }
+.aviso-plazas b { color: var(--acento); }
+.latido { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--verde);
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--verde) 60%, transparent); animation: latido 2s infinite; }
+@keyframes latido { 70% { box-shadow: 0 0 0 9px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+@media (prefers-reduced-motion: reduce) { .latido { animation: none; } }
+.fundadores .etiqueta { color: var(--acento); background: color-mix(in srgb, var(--acento) 12%, transparent); }
+.fundadores h2 [data-plazas-libres] { color: var(--acento); }
+.pasos-espera { list-style: none; padding: 0; margin: 20px 0 26px; display: grid; gap: 10px; }
+.pasos-espera li { display: flex; gap: 12px; align-items: center; font-size: 16px; }
+.pasos-espera b { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 14px;
+  color: #fff; background: var(--acento); }
+.fundadores .boton { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.fundadores .boton.secundario { border: 1px solid var(--linea); }
+.contador-plazas { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 18px; padding: 28px;
+  box-shadow: 0 16px 40px rgba(16, 24, 40, .08); }
+.cifra-plazas { display: flex; align-items: baseline; gap: 12px; margin-bottom: 14px; }
+.cifra-plazas > b { font-size: 64px; line-height: 1; letter-spacing: -.03em; color: var(--acento); }
+.cifra-plazas > span { color: var(--suave); font-size: 17px; }
+.barra-plazas { height: 10px; border-radius: 999px; background: color-mix(in srgb, var(--acento) 14%, transparent);
+  overflow: hidden; margin-bottom: 18px; }
+.barra-plazas i { display: block; height: 100%; width: 0; background: var(--naranja); border-radius: 999px; transition: width .8s ease; }
+.rejilla-plazas { display: grid; grid-template-columns: repeat(20, 1fr); gap: 5px; }
+.rejilla-plazas i, .leyenda-plazas i { display: block; aspect-ratio: 1; border-radius: 3px;
+  background: color-mix(in srgb, var(--acento) 22%, transparent); }
+.rejilla-plazas i.ocupada, .leyenda-plazas i.ocupada { background: var(--naranja); }
+.leyenda-plazas { display: flex; gap: 18px; margin: 14px 0 0; font-size: 14px; color: var(--suave); }
+.leyenda-plazas span { display: inline-flex; align-items: center; gap: 7px; }
+.leyenda-plazas i { width: 12px; }
+.contador-plazas .pie-ficha { text-align: left; margin-bottom: 0; }
+.plazas-agotadas .fundadores [data-plan="fundador"] { display: none; }
+@media (max-width: 860px) {
+  .contador-plazas { padding: 20px; }
+  .cifra-plazas > b { font-size: 52px; }
+  .rejilla-plazas { gap: 4px; }
+}
+@media (max-width: 600px) { .aviso-plazas { font-size: 13.5px; } .rejilla-plazas { gap: 3px; } .rejilla-plazas i { border-radius: 2px; } }
+.leyenda-plazas { display: none; } .plazas-ok .leyenda-plazas { display: flex; }
