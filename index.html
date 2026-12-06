@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://aivalue.es/">
 <meta property="og:image" content="https://aivalue.es/ficha.jpg">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="estilo.css?v=9">
+<link rel="stylesheet" href="estilo.css?v=10">
 </head>
 <body>
 <header><div class="envoltorio">
@@ -32,6 +32,9 @@
         <a class="boton" href="#precios">Apúntate a la beta gratis</a>
         <a class="boton secundario" href="#que-ves">Ver qué analiza</a>
       </div>
+      <a class="aviso-plazas" href="#fundadores"><span class="latido" aria-hidden="true"></span>
+        <span class="sin-dato">Plan fundador: solo para los primeros 100</span>
+        <span class="con-dato">Plan fundador: quedan <b data-plazas-libres>100</b> de <span data-plazas-total>100</span> plazas</span></a>
       <ul class="cifras">
         <li><b>Cualquier mercado</b><span>EE. UU., Europa y resto del mundo</span></li>
         <li><b>Hasta 10-15 años</b><span>de cuentas oficiales (SEC y ESEF)</span></li>
@@ -149,6 +152,36 @@
     </div>
   </section>
 
+  <section id="fundadores" class="franja fundadores">
+    <div class="envoltorio dos-columnas">
+      <div>
+        <p class="etiqueta">Lista de espera · plan Fundador</p>
+        <h2><span class="sin-dato">Solo hay 100 plazas de fundador</span>
+          <span class="con-dato">Quedan <span data-plazas-libres>100</span> plazas de fundador</span></h2>
+        <p class="suave">Los primeros 100 se quedan el plan Completo + IA a <b>9 €/mes o 90 €/año para siempre</b>,
+          aunque el precio suba después. Apúntate a la lista de espera y te avisamos en cuanto tengas tu plaza.</p>
+        <ul class="pasos-espera">
+          <li><b>1</b><span>Te apuntas con tu correo (sin tarjeta).</span></li>
+          <li><b>2</b><span>Te avisamos por orden de llegada.</span></li>
+          <li><b>3</b><span>Entras con tu precio congelado de por vida.</span></li>
+        </ul>
+        <div class="acciones">
+          <button class="boton" type="button" data-plan="fundador">Apuntarme a la lista de espera</button>
+          <a class="boton secundario" href="#precios">Ver planes</a>
+        </div>
+      </div>
+      <div class="contador-plazas">
+        <div class="cifra-plazas"><b data-plazas-libres>100</b>
+          <span><span class="con-dato">plazas libres de <span data-plazas-total>100</span></span><span class="sin-dato">plazas en total</span></span></div>
+        <div class="barra-plazas" aria-hidden="true"><i id="barra-plazas"></i></div>
+        <div class="rejilla-plazas" id="rejilla-plazas" aria-hidden="true"></div>
+        <p class="leyenda-plazas"><span><i class="ocupada"></i>Ocupadas: <b data-plazas-ocupadas>0</b></span><span><i></i>Libres</span></p>
+        <p class="pie-ficha"><span class="con-dato">Contador real de la app, se actualiza cada 5 minutos.</span>
+          <span class="sin-dato">Cada cuadrado es una plaza de fundador.</span></p>
+      </div>
+    </div>
+  </section>
+
   <section id="precios" class="envoltorio anual">
     <h2 class="centrado">Precios</h2>
     <p class="entradilla-precios centrado estrecho">Durante la beta no cobramos nada. Elige el plan que te interesa y te avisamos cuando abra.</p>
@@ -178,7 +211,7 @@
         <button class="boton secundario" data-plan="pago">Me interesa con IA</button>
       </div>
       <div class="plan destacado">
-        <div class="cinta">Solo los primeros 100</div>
+        <div class="cinta"><span class="sin-dato">Solo los primeros 100</span><span class="con-dato">Quedan <span data-plazas-libres>100</span> de <span data-plazas-total>100</span></span></div>
         <div class="num">FUNDADOR</div><h3><span class="solo-mes">9 € <small>/mes, de por vida</small></span><span class="solo-anio">90 € <small>/año, de por vida</small></span></h3>
         <div class="ahorro"><span class="solo-mes">o 90 € al año (2 meses gratis)</span><span class="solo-anio">Ahorras 18 € al año</span></div>
         <p>El plan Completo + IA a precio congelado para siempre.</p>
@@ -189,7 +222,7 @@
     <p class="pie-ficha centrado">Precios con IVA incluido. Sin permanencia: cancelas cuando quieras.</p>
     <div id="gracias" class="gracias" hidden>
       <h3 id="gracias-titulo">¡Gracias!</h3>
-      <p>Todavía no cobramos nada: estamos midiendo el interés. Déjanos tu correo y te avisamos cuando abramos tu plan
+      <p>Déjanos tu correo y te avisamos en cuanto abramos tu plaza, por orden de llegada
         (solo para eso; puedes darte de baja cuando quieras).</p>
       <form id="form-aviso" method="post" target="_blank">
         <input type="email" name="email" required placeholder="tu@correo.com" aria-label="Correo electrónico">
@@ -244,5 +277,6 @@ s.querySelectorAll("[data-periodo]").forEach(function(x){x.setAttribute("aria-pr
 </script>
 <script src="config.js?v=3"></script>
 <script src="interes.js?v=4"></script>
+<script src="plazas.js?v=1"></script>
 </body>
 </html>
