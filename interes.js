@@ -30,9 +30,16 @@
   }
   var nombres = { beta: "la beta gratis", completo: "el plan Completo", pago: "el plan Completo + IA", fundador: "el precio fundador" };
   document.querySelectorAll("[data-plan]").forEach(function (b) {
-    b.addEventListener("click", function () {
+    b.addEventListener("click", function (ev) {
       var plan = b.getAttribute("data-plan");
       contar("clic-" + plan + "/" + origen, "Clic en " + plan + " desde " + origen);
+      // Enlace a la app (prueba gratis): se cuenta el clic y se va a la app, sin el formulario de aviso.
+      if (b.tagName === "A" && b.href.indexOf("app.aivalue.es") !== -1) {
+        if (!(window.goatcounter && window.goatcounter.count) && cfg.goatcounter) {
+          ev.preventDefault(); setTimeout(function () { location.href = b.href; }, 400);
+        }
+        return;
+      }
       var g = document.getElementById("gracias");
       document.getElementById("gracias-titulo").textContent = "¡Gracias por tu interés en " + nombres[plan] + "!";
       document.getElementById("form-tag").value = plan;

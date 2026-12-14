@@ -23,13 +23,13 @@
 <main>
   <section class="portada envoltorio">
     <div>
-      <p class="etiqueta">Beta · prueba gratis</p>
+      <p class="etiqueta">Beta abierta · prueba gratis</p>
       <h1>Una buena empresa no siempre es una buena inversión</h1>
       <p class="entradilla">AI-VALUE te dice las dos cosas. Escribe un ticker de cualquier mercado y en un minuto ves
         si el negocio es bueno, cuánto puede valer en tres escenarios y qué tiene que pasar para que lo valga.
         Todo en gráficos, sin hojas de cálculo.</p>
       <div class="acciones">
-        <a class="boton" href="#precios">Apúntate a la beta gratis</a>
+        <a class="boton" href="https://app.aivalue.es/entrar?alta=1" data-plan="beta">Pruébala gratis: 3 análisis</a>
         <a class="boton secundario" href="#que-ves">Ver qué analiza</a>
       </div>
       <a class="aviso-plazas" href="#fundadores"><span class="latido" aria-hidden="true"></span>
@@ -142,7 +142,7 @@
           <li><b>Abre la app</b> y te avisa si alguna entra en zona de compra.</li>
           <li><b>Revisa</b> si los supuestos se cumplen y ajusta en un clic.</li>
         </ol>
-        <a class="boton" href="#precios">Quiero probarla</a>
+        <a class="boton" href="https://app.aivalue.es/entrar?alta=1" data-plan="beta">Pruébala gratis: 3 análisis</a>
       </div>
       <figure class="movil">
         <video src="img/video_portada.mp4?v=3" poster="img/video_portada.jpg" playsinline preload="metadata" controls
@@ -194,7 +194,7 @@
         <div class="num">PRUEBA GRATIS</div><h3>0 €</h3>
         <p>Prueba gratis: 3 análisis, sin tarjeta. Para ver cómo funciona.</p>
         <ul class="incluye"><li>3 análisis en total</li><li>Cartera de 3 empresas</li><li>Calidad, escenarios y competidores</li><li class="no">Sin analistas de IA</li></ul>
-        <button class="boton" data-plan="beta">Apúntate a la beta gratis</button>
+        <a class="boton" href="https://app.aivalue.es/entrar?alta=1" data-plan="beta">Crear cuenta gratis</a>
       </div>
       <div class="plan">
         <div class="num">COMPLETO</div><h3><span class="solo-mes">9 € <small>/mes</small></span><span class="solo-anio">90 € <small>/año</small></span></h3>
@@ -249,8 +249,8 @@
       <p>Ayuda, pero no hace falta ser experto. Cada gráfico lleva una frase que explica qué mirar, y los analistas de IA
         justifican cada supuesto en lenguaje sencillo.</p></details>
     <details><summary>¿Necesito instalar algo?</summary>
-      <p>No. AI-VALUE funciona en el navegador, desde el ordenador o el móvil. Ahora mismo está en beta cerrada con unos pocos
-        invitados: apúntate y te avisamos en cuanto abramos.</p></details>
+      <p>No. AI-VALUE funciona en el navegador, desde el ordenador o el móvil. Crea tu cuenta gratis en
+        <a href="https://app.aivalue.es/entrar?alta=1">app.aivalue.es</a>: la revisamos y te avisamos por correo en cuanto esté activa.</p></details>
   </section>
 
   <div class="envoltorio">
@@ -262,7 +262,7 @@
       <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
   </div>
 </main>
-<a class="barra-movil" id="barra-movil" href="#precios">Apúntate a la beta gratis</a>
+<a class="barra-movil" id="barra-movil" href="https://app.aivalue.es/entrar?alta=1" data-plan="beta">Pruébala gratis: 3 análisis</a>
 <script>
 (function(){var b=document.getElementById("barra-movil"),p=document.getElementById("precios"),t=document.querySelector(".portada .acciones");
 if(!("IntersectionObserver" in window)||!b||!p)return;var v={};
@@ -276,7 +276,7 @@ var anual=b.getAttribute("data-periodo")==="anio";s.classList.toggle("anual",anu
 s.querySelectorAll("[data-periodo]").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});});});})();
 </script>
 <script src="config.js?v=3"></script>
-<script src="interes.js?v=4"></script>
+<script src="interes.js?v=5"></script>
 <script src="plazas.js?v=1"></script>
 </body>
 </html>
